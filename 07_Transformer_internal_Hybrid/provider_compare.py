@@ -50,7 +50,7 @@ def run_anthropic(prompt=PROMPT):
                   getattr(r.usage,"cache_creation_input_tokens",None))
 
 def offline():
-    return Result("scripted-test-double", "none", "Verified sources support auditability.", None, None)
+    return Result("scripted-tests-double", "none", "Verified sources support auditability.", None, None)
 
 def main():
     p = argparse.ArgumentParser()

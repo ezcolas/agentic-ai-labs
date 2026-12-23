@@ -46,7 +46,7 @@ class LabTests(unittest.TestCase):
         self.assertTrue(all(0<=i<256 for i in out))
     def test_offline_is_labeled(self):
         r=offline()
-        self.assertEqual(r.provider,"scripted-test-double")
+        self.assertEqual(r.provider,"scripted-tests-double")
         self.assertIsNone(r.input_tokens)
 
 if __name__ == "__main__":
